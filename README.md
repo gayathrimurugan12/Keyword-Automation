@@ -3,22 +3,39 @@
 To develop a UiPath automation process that simulates keyboard operations such as typing text and pressing shortcut keys using Type Into and Send Hotkey activities.
 
 ## Procedure:
+
 Step 1 : Open UiPath Studio.
+
 Create a new process named Ex 9 KeyboardAutomation.
+
 Step 2: Launch the Target Application.
+
 Use the Use Application/Browser activity to open Notepad (or any text editor).
+
 Path: C:\Windows\System32\notepad.exe
+
 Step 3: Simulate Typing Text.
+
 Drag a Type Into activity inside the Use Application/Browser container.
+
 Enter the text:
+
 This is Keyboard Automation using UiPath.
+
 In the Properties panel, enable SimulateType = True (for background typing).
+
 Step 4: Simulate Shortcut Keys.
+
 Add a Send Hotkey activity to perform key combinations such as:
+
 Ctrl + S → to save the file.
+
 Step 5: Add Delay (Optional).
+
 Insert Delay activities between actions to ensure the system has enough time to respond.
+
 Step 6: Save and Run the Workflow.
+
 Execute the process and observe the simulated keystrokes in Notepad.
 
 <img width="1919" height="1075" alt="image" src="https://github.com/user-attachments/assets/016969ed-7f6f-41b5-bdb4-e06bcd80e599" />
